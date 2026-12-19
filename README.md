@@ -6,6 +6,17 @@ ClipboardCycle makes it easier to reuse multiple copied text snippets without re
 
 ## Features
 
+## Screenshots
+
+### Clipboard History
+![ClipboardCycle Clipboard History](Demo2.png)
+
+### Navigation
+![ClipboardCycle Navigation](Demo3.png)
+
+### History Selection
+![ClipboardCycle History Selection](Demo2.png)
+
 - **Clipboard history:** Keeps up to 50 unique text entries in memory.
 - **Cycle through copies:** Navigate between previously copied text using your keyboard.
 - **Oldest and newest access:** Quickly start with either the oldest or newest copied entry.
